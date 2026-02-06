@@ -13,3 +13,4 @@ def capitalized_list_items(lst : list):
     return ls
 
 print(capitalized_list_items(["umang", "peski", "sujata"]))
+
